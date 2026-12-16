@@ -212,7 +212,7 @@ export default function Projects() {
               key={project.id}
               className={i >= MOBILE_PROJECT_COUNT ? "hidden lg:block" : ""}
             >
-              <ProjectCard project={project} maxTags={3} />
+              <ProjectCard project={project} />
             </div>
           ))}
         </div>
