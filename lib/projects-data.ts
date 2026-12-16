@@ -36,223 +36,107 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: "01",
-    slug: "crosshere",
+    slug: "wordol",
 
-    title: "CrossHere",
-    subtitle: "School Emergency Management Platform",
-
-    description:
-      "A real-time, role-based healthcare emergency management platform designed for modern schools.",
-
-    longDescription:
-      "CrossHere is a comprehensive emergency management platform built to modernize how schools handle healthcare incidents. The system provides role-based dashboards for administrators, nurses, teachers, and responders — enabling real-time coordination during critical moments. From incident reporting to resource dispatch, every workflow is designed for speed and clarity under pressure.",
-
-    year: "2026",
-    status: "In Progress",
-
-    image: "/images/projects/crosshere-light.webp",
-    darkImage: "/images/projects/crosshere-dark.webp",
-    gallery: [],
-
-    tags: [
-      "Next.js",
-      "Supabase",
-      "Framer Motion",
-      "React",
-      "TypeScript",
-      "shadcn/ui",
-      "Tailwind CSS",
-      "Vercel",
-    ],
-
-    role: "Frontend Developer",
-    team: "4 Members",
-    duration: "2025–2026",
-    category: "Full Stack",
-
-    problem:
-      "Schools lack a unified, real-time system for managing healthcare emergencies. Existing processes rely on manual communication, causing delays and confusion during critical incidents.",
-
-    solution:
-      "A centralized platform with role-based access, real-time notifications, and streamlined workflows that enable instant coordination between school staff during emergencies.",
-
-    features: [
-      "Role-based dashboards for administrators, nurses, and teachers",
-      "Real-time incident reporting and status tracking",
-      "Automated notification system for emergency responders",
-      "Resource management and dispatch coordination",
-      "Comprehensive incident history and analytics",
-    ],
-
-    github: "https://github.com/ryanestoque/crosshere",
-    demo: "https://crosshere.vercel.app",
-
-    featured: true,
-  },
-  {
-    id: "02",
-    slug: "dripdrop",
-
-    title: "DripDrop",
-    subtitle: "Smart Clothesline IoT Dashboard",
+    title: "Wordol",
+    subtitle: "A Cebuano Wordle Game",
 
     description:
-      "A real-time IoT dashboard designed to monitor and remotely control an automated smart clothesline system.",
+      "A Cebuano word puzzle game inspired by the popular game Wordle",
 
     longDescription:
-      "DripDrop bridges the gap between hardware automation and user-friendly web interfaces. The dashboard provides real-time sensor data visualization, remote control capabilities, and intelligent automation rules for an IoT-powered clothesline system. Users can monitor weather conditions, humidity levels, and system status from anywhere.",
+      "Wordol is an engaging web-based word puzzle game specifically tailored for the Cebuano language. Inspired by the global phenomenon Wordle, it provides daily challenges to native speakers and language learners alike. The game aims to promote and preserve the Cebuano vocabulary through interactive gameplay, featuring streak tracking and progress saving via Firebase.",
 
-    year: "2026",
+    year: "2025",
     status: "Completed",
 
-    image: "/images/projects/dripdrop-light.webp",
-    darkImage: "/images/projects/dripdrop-dark.webp",
+    image: "/images/projects/wordol-light.webp",
+    darkImage: "/images/projects/wordol-dark.webp",
     gallery: [],
 
     tags: [
       "Firebase",
       "Vite",
-      "Framer Motion",
       "React",
       "TypeScript",
       "Tailwind CSS",
       "shadcn/ui",
-      "Vercel",
     ],
 
     role: "Full Stack Developer",
-    team: "8 Members",
+    team: "4 Members",
     duration: "2025",
-    category: "IoT / Full Stack",
+    category: "Full Stack",
 
     problem:
-      "Manual clothesline management is inefficient and weather-dependent. Users need a way to automate and remotely control their clothesline system based on real-time environmental data.",
+      "There is a lack of modern, interactive digital tools designed to promote and preserve local Philippine languages like Cebuano, making it difficult for younger generations to engage with their native language online.",
 
     solution:
-      "An IoT dashboard that integrates with hardware sensors and actuators, providing real-time monitoring, remote control, and automated responses to changing weather conditions.",
+      "A culturally localized word puzzle game that offers an entertaining daily challenge, encouraging vocabulary retention and language appreciation among Cebuano speakers while providing a smooth, modern web experience.",
 
     features: [
-      "Real-time sensor data visualization with live charts",
-      "Remote motor and servo control via web interface",
-      "Weather-based automation rules engine",
-      "Push notifications for weather alerts",
-      "Historical data logging and trend analysis",
+      "Daily Cebuano five-word puzzles with six attempts",
+      "Real-time letter position feedback and validation",
+      "Player statistics and win streak tracking with Firebase",
+      "Responsive design with seamless dark mode support",
     ],
 
-    github: "https://github.com/ryanestoque",
-    demo: "https://drip-drop-alpha.vercel.app/",
+    github: "https://github.com/ryanestoque/wordol-web",
+    demo: "https://wordol-ph.vercel.app",
 
-    featured: true,
+    featured: false,
+    demoAvailable: true,
   },
   {
-    id: "03",
-    slug: "efz-2",
+    id: "02",
+    slug: "cross-server",
 
-    title: "EFZ 2.0",
-    subtitle: "Neobrutalist E-Commerce Platform",
+    title: "Cross-Server",
+    subtitle: "HCDC Canteen Web App",
 
     description:
-      "An unofficial e-commerce platform for EFZ Computer Shop, featuring a neobrutalist design.",
+      "A 2024 unofficial online Holy Cross of Davao College (HCDC) Canteen mockup utilizing local storage",
 
     longDescription:
-      "EFZ 2.0 reimagines the online shopping experience for a local computer shop with a bold neobrutalist design language. The platform features product browsing with advanced filtering, a shopping cart system, and a checkout flow — all wrapped in a distinctive visual identity that stands apart from conventional e-commerce templates.",
+      "Cross-Server is an unofficial canteen web app mockup for Holy Cross of Davao College (HCDC), built with vanilla web technologies. The app simulates an online ordering experience — allowing users to browse a menu, manage a cart, and proceed through a checkout flow — all persisted through local storage without a backend.",
 
-    year: "2026",
+    year: "2025",
     status: "Completed",
 
-    image: "/images/projects/efz-neo-light.webp",
-    darkImage: "/images/projects/efz-neo-dark.webp",
+    image: "/images/projects/cross-server.webp",
     gallery: [],
 
     tags: [
-      "Vite",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "shadcn/ui",
-      "Vercel",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Vite"
     ],
 
-    role: "Frontend Developer",
-    team: "4 Members",
-    duration: "2026",
+    role: "Full Stack Developer",
+    team: "Solo",
+    duration: "2025",
     category: "Frontend",
 
     problem:
-      "The local computer shop lacked an online presence that reflected its brand personality. Generic e-commerce templates failed to capture the shop's unique identity and customer experience.",
+      "The school canteen lacked a digital interface, requiring students to queue in person with no way to browse the menu or plan orders ahead of time.",
 
     solution:
-      "A custom-built e-commerce frontend with a neobrutalist design system that creates a memorable shopping experience while maintaining usability and performance.",
+      "A lightweight web app built with vanilla HTML, CSS, and JavaScript that simulates canteen ordering using local storage for cart and order persistence — no backend required.",
 
     features: [
-      "Neobrutalist design system with bold typography and colors",
-      "Product catalog with search and category filtering",
-      "Shopping cart with persistent state management",
-      "Responsive design optimized for all screen sizes",
-      "Smooth page transitions and micro-interactions",
+      "Menu browsing by food category",
+      "Cart management with local storage persistence",
+      "Order summary and checkout flow",
+      "Responsive design optimized for mobile use",
     ],
 
-    github: "https://github.com/ryanestoque/efz-2.0",
-    demo: "https://efz-neo.vercel.app",
-
-    featured: true,
+    github: "https://github.com/ryanestoque/cross-server",
+    demo: "https://cross-server.vercel.app",
+    featured: false,
   },
   {
-    id: "04",
-    slug: "flag-and-play",
-
-    title: "Flag&Play",
-    subtitle: "AR Geography Learning App",
-
-    description:
-      "An educational augmented reality web application that lets users scan country flags to discover geography facts and 3D landmarks.",
-
-    longDescription:
-      "Flag&Play transforms geography education through augmented reality. By pointing a device camera at country flags, users unlock interactive 3D landmarks, cultural facts, and geographical information. The application leverages WebAR technology to create an engaging learning experience without requiring any app installation.",
-
-    year: "2026",
-    status: "Completed",
-
-    image: "/images/projects/flag-and-play-light.webp",
-    gallery: [],
-
-    tags: [
-      "MindAR",
-      "Vite",
-      "Framer Motion",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "shadcn/ui",
-      "Vercel",
-    ],
-
-    role: "Frontend Developer",
-    team: "4 Members",
-    duration: "2026",
-    category: "AR / Interactive",
-
-    problem:
-      "Traditional geography education relies on static textbooks and memorization, leading to low student engagement and poor retention of geographical knowledge.",
-
-    solution:
-      "An AR-powered web application that makes geography interactive and memorable by overlaying 3D landmarks and facts onto physical country flags, turning passive learning into active exploration.",
-
-    features: [
-      "WebAR flag detection using MindAR image tracking",
-      "Interactive 3D landmark models rendered with Three.js",
-      "Country fact cards with cultural and geographical data",
-      "No app installation required — runs entirely in the browser",
-      "Mobile-optimized camera interface with smooth AR overlays",
-    ],
-
-    github: "https://github.com/ryanestoque/flag-and-play",
-    demo: "https://flag-and-play.vercel.app",
-
-    featured: true,
-  },
-  {
-    id: "05",
+    id: "03",
     slug: "arado-pos",
 
     title: "Arado Enterprises POS and Inventory System",
@@ -312,105 +196,166 @@ export const projects: Project[] = [
     demoAvailable: false,
   },
   {
-    id: "06",
-    slug: "wordol",
+    id: "04",
+    slug: "efz-2",
 
-    title: "Wordol",
-    subtitle: "A Cebuano Wordle Game",
+    title: "EFZ 2.0",
+    subtitle: "Neobrutalist E-Commerce Platform",
 
     description:
-      "A Cebuano word puzzle game inspired by the popular game Wordle",
+      "An unofficial e-commerce platform for EFZ Computer Shop, featuring a neobrutalist design.",
 
     longDescription:
-      "Wordol is an engaging web-based word puzzle game specifically tailored for the Cebuano language. Inspired by the global phenomenon Wordle, it provides daily challenges to native speakers and language learners alike. The game aims to promote and preserve the Cebuano vocabulary through interactive gameplay, featuring streak tracking and progress saving via Firebase.",
+      "EFZ 2.0 reimagines the online shopping experience for a local computer shop with a bold neobrutalist design language. The platform features product browsing with advanced filtering, a shopping cart system, and a checkout flow — all wrapped in a distinctive visual identity that stands apart from conventional e-commerce templates.",
 
-    year: "2025",
+    year: "2026",
     status: "Completed",
 
-    image: "/images/projects/wordol-light.webp",
-    darkImage: "/images/projects/wordol-dark.webp",
+    image: "/images/projects/efz-neo-light.webp",
+    darkImage: "/images/projects/efz-neo-dark.webp",
     gallery: [],
 
     tags: [
-      "Firebase",
       "Vite",
       "React",
       "TypeScript",
       "Tailwind CSS",
       "shadcn/ui",
+      "Vercel",
     ],
 
-    role: "Full Stack Developer",
+    role: "Frontend Developer",
     team: "4 Members",
-    duration: "2025",
-    category: "Full Stack",
-
-    problem:
-      "There is a lack of modern, interactive digital tools designed to promote and preserve local Philippine languages like Cebuano, making it difficult for younger generations to engage with their native language online.",
-
-    solution:
-      "A culturally localized word puzzle game that offers an entertaining daily challenge, encouraging vocabulary retention and language appreciation among Cebuano speakers while providing a smooth, modern web experience.",
-
-    features: [
-      "Daily Cebuano five-word puzzles with six attempts",
-      "Real-time letter position feedback and validation",
-      "Player statistics and win streak tracking with Firebase",
-      "Responsive design with seamless dark mode support",
-    ],
-
-    github: "https://github.com/ryanestoque/wordol-web",
-    demo: "https://wordol-ph.vercel.app",
-
-    featured: false,
-    demoAvailable: true,
-  },
-  {
-    id: "07",
-    slug: "cross-server",
-
-    title: "Cross-Server",
-    subtitle: "HCDC Canteen Web App",
-
-    description:
-      "A 2024 unofficial online Holy Cross of Davao College (HCDC) Canteen mockup utilizing local storage",
-
-    longDescription:
-      "Cross-Server is an unofficial canteen web app mockup for Holy Cross of Davao College (HCDC), built with vanilla web technologies. The app simulates an online ordering experience — allowing users to browse a menu, manage a cart, and proceed through a checkout flow — all persisted through local storage without a backend.",
-
-    year: "2025",
-    status: "Completed",
-
-    image: "/images/projects/cross-server.webp",
-    gallery: [],
-
-    tags: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Vite"
-    ],
-
-    role: "Full Stack Developer",
-    team: "Solo",
-    duration: "2025",
+    duration: "2026",
     category: "Frontend",
 
     problem:
-      "The school canteen lacked a digital interface, requiring students to queue in person with no way to browse the menu or plan orders ahead of time.",
+      "The local computer shop lacked an online presence that reflected its brand personality. Generic e-commerce templates failed to capture the shop's unique identity and customer experience.",
 
     solution:
-      "A lightweight web app built with vanilla HTML, CSS, and JavaScript that simulates canteen ordering using local storage for cart and order persistence — no backend required.",
+      "A custom-built e-commerce frontend with a neobrutalist design system that creates a memorable shopping experience while maintaining usability and performance.",
 
     features: [
-      "Menu browsing by food category",
-      "Cart management with local storage persistence",
-      "Order summary and checkout flow",
-      "Responsive design optimized for mobile use",
+      "Neobrutalist design system with bold typography and colors",
+      "Product catalog with search and category filtering",
+      "Shopping cart with persistent state management",
+      "Responsive design optimized for all screen sizes",
+      "Smooth page transitions and micro-interactions",
     ],
 
-    github: "https://github.com/ryanestoque/cross-server",
-    demo: "https://cross-server.vercel.app",
-    featured: false,
+    github: "https://github.com/ryanestoque/efz-2.0",
+    demo: "https://efz-neo.vercel.app",
+
+    featured: true,
+  },
+  {
+    id: "05",
+    slug: "dripdrop",
+
+    title: "DripDrop",
+    subtitle: "Smart Clothesline IoT Dashboard",
+
+    description:
+      "A real-time IoT dashboard designed to monitor and remotely control an automated smart clothesline system.",
+
+    longDescription:
+      "DripDrop bridges the gap between hardware automation and user-friendly web interfaces. The dashboard provides real-time sensor data visualization, remote control capabilities, and intelligent automation rules for an IoT-powered clothesline system. Users can monitor weather conditions, humidity levels, and system status from anywhere.",
+
+    year: "2026",
+    status: "Completed",
+
+    image: "/images/projects/dripdrop-light.webp",
+    darkImage: "/images/projects/dripdrop-dark.webp",
+    gallery: [],
+
+    tags: [
+      "Firebase",
+      "Vite",
+      "Framer Motion",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Vercel",
+    ],
+
+    role: "Full Stack Developer",
+    team: "8 Members",
+    duration: "2025",
+    category: "IoT / Full Stack",
+
+    problem:
+      "Manual clothesline management is inefficient and weather-dependent. Users need a way to automate and remotely control their clothesline system based on real-time environmental data.",
+
+    solution:
+      "An IoT dashboard that integrates with hardware sensors and actuators, providing real-time monitoring, remote control, and automated responses to changing weather conditions.",
+
+    features: [
+      "Real-time sensor data visualization with live charts",
+      "Remote motor and servo control via web interface",
+      "Weather-based automation rules engine",
+      "Push notifications for weather alerts",
+      "Historical data logging and trend analysis",
+    ],
+
+    github: "https://github.com/ryanestoque",
+    demo: "https://drip-drop-alpha.vercel.app/",
+
+    featured: true,
+  },
+  {
+    id: "06",
+    slug: "flag-and-play",
+
+    title: "Flag&Play",
+    subtitle: "AR Geography Learning App",
+
+    description:
+      "An educational augmented reality web application that lets users scan country flags to discover geography facts and 3D landmarks.",
+
+    longDescription:
+      "Flag&Play transforms geography education through augmented reality. By pointing a device camera at country flags, users unlock interactive 3D landmarks, cultural facts, and geographical information. The application leverages WebAR technology to create an engaging learning experience without requiring any app installation.",
+
+    year: "2026",
+    status: "Completed",
+
+    image: "/images/projects/flag-and-play-light.webp",
+    gallery: [],
+
+    tags: [
+      "MindAR",
+      "Vite",
+      "Framer Motion",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Vercel",
+    ],
+
+    role: "Frontend Developer",
+    team: "4 Members",
+    duration: "2026",
+    category: "AR / Interactive",
+
+    problem:
+      "Traditional geography education relies on static textbooks and memorization, leading to low student engagement and poor retention of geographical knowledge.",
+
+    solution:
+      "An AR-powered web application that makes geography interactive and memorable by overlaying 3D landmarks and facts onto physical country flags, turning passive learning into active exploration.",
+
+    features: [
+      "WebAR flag detection using MindAR image tracking",
+      "Interactive 3D landmark models rendered with Three.js",
+      "Country fact cards with cultural and geographical data",
+      "No app installation required — runs entirely in the browser",
+      "Mobile-optimized camera interface with smooth AR overlays",
+    ],
+
+    github: "https://github.com/ryanestoque/flag-and-play",
+    demo: "https://flag-and-play.vercel.app",
+
+    featured: true,
   },
 ];
 
