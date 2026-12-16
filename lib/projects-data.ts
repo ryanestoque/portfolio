@@ -36,6 +36,65 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: "01",
+    slug: "writewise",
+
+    title: "WriteWise",
+    subtitle: "CV & CNN Cursive Handwriting Assessment System",
+
+    description:
+      "A computer vision and CNN-based diagnostic system that evaluates cursive handwriting worksheets and tracks student progress across teacher and parent portals.",
+
+    longDescription:
+      "WriteWise automates the evaluation of cursive handwriting worksheets by extracting physical stroke features with OpenCV and assessing character formation quality with a fine-tuned MobileNetV2 CNN. Designed for basic education teachers and parents, the system replaces subjective manual grading with transparent, criterion-level diagnostic feedback — complete with interactive vector stroke overlays, dynamic writing tips, and longitudinal progress tracking.",
+
+    year: "2026",
+    status: "Completed",
+
+    image: "/images/projects/writewise-light.webp",
+    gallery: [],
+
+    tags: [
+      "Next.js",
+      "FastAPI",
+      "Python",
+      "OpenCV",
+      "TensorFlow",
+      "Supabase",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Vercel",
+      "Railway",
+    ],
+
+    role: "Lead Developer",
+    team: "4 Members",
+    duration: "2026",
+    category: "AI / Full Stack",
+
+    problem:
+      "Manual cursive handwriting evaluation is time-consuming, subjective, and inconsistent — leaving basic education teachers with heavy grading workloads and parents with little visibility into their child's handwriting development.",
+
+    solution:
+      "A paper-first web platform combining OpenCV stroke feature extraction and a fine-tuned MobileNetV2 CNN to score worksheets across five measurable criteria — Letter Formation, Size Consistency, Spacing, Slant Uniformity, and Baseline Alignment — with explainable visual overlays and progress dashboards.",
+
+    features: [
+      "Automated cursive evaluation across 5 measurable criteria using OpenCV and a fine-tuned MobileNetV2 CNN",
+      "Interactive vector stroke overlays, qualitative band breakdowns, and dynamic writing tips",
+      "Dedicated Teacher & Parent portals with classroom rosters, assignments, Return & Release workflows, and CSV gradebook",
+      "Interactive stroke-by-stroke SVG Cursive Guide and custom 3-rule Word Preview sheet",
+      "13-code smartphone image quality gate with EXIF stripping and RA 10173 privacy-by-design RLS",
+    ],
+
+    github: "https://github.com/ryanestoque/writewise",
+    demo: "https://writewise.tech",
+
+    featured: true,
+    demoAvailable: true,
+  },
+  {
+    id: "02",
     slug: "wordol",
 
     title: "Wordol",
@@ -88,7 +147,7 @@ export const projects: Project[] = [
     demoAvailable: true,
   },
   {
-    id: "02",
+    id: "03",
     slug: "cross-server",
 
     title: "Cross-Server",
@@ -136,7 +195,7 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    id: "03",
+    id: "04",
     slug: "arado-pos",
 
     title: "Arado Enterprises POS and Inventory System",
@@ -196,7 +255,7 @@ export const projects: Project[] = [
     demoAvailable: false,
   },
   {
-    id: "04",
+    id: "05",
     slug: "efz-2",
 
     title: "EFZ 2.0",
@@ -249,7 +308,7 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: "05",
+    id: "06",
     slug: "dripdrop",
 
     title: "DripDrop",
@@ -304,7 +363,7 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: "06",
+    id: "07",
     slug: "flag-and-play",
 
     title: "Flag&Play",
