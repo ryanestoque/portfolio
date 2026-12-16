@@ -12,7 +12,6 @@ import Image from "next/image";
 import { experiences, type Experience } from "@/lib/experience-data";
 import CertificateLightbox from "@/components/ui/CertificateLightbox";
 import { ScrollRevealBars } from "@/components/ui/ScrollRevealBars";
-import SectionHeader from "@/components/ui/SectionHeader";
 import { ease } from "@/lib/animations";
 import DesktopExperienceRow from "./DesktopExperienceRow";
 
@@ -263,26 +262,20 @@ export default function DesktopExperience() {
       >
         <div className="relative z-10 max-w-[1400px] mx-auto px-6 md:px-10 lg:px-16">
           {/* ── Section Header ────────────────────── */}
-          <div>
-            <div className="mb-16">
-              <SectionHeader number="III" label="ROAD TO MASTERY" />
-            </div>
-
-            <div className="mb-20">
-              <h2
-                id="desktop-experience-heading"
-                className="font-heading text-[clamp(2.5rem,6vw,5rem)] font-semibold leading-[1.1] text-gradient lg:max-w-3xl flex flex-col items-start"
-              >
-                <ScrollRevealBars duration={1} delay={0}>
-                  <span>
-                    <span className="font-normal">Enrolled</span> in
-                  </span>
-                </ScrollRevealBars>
-                <ScrollRevealBars duration={1} delay={0.15}>
-                  <span>experiences.</span>
-                </ScrollRevealBars>
-              </h2>
-            </div>
+          <div className="mb-20">
+            <h2
+              id="desktop-experience-heading"
+              className="font-heading text-[clamp(2.5rem,6vw,5rem)] font-semibold leading-[1.1] text-gradient lg:max-w-3xl flex flex-col items-start"
+            >
+              <ScrollRevealBars duration={1} delay={0}>
+                <span>
+                  <span className="font-normal">Enrolled</span> in
+                </span>
+              </ScrollRevealBars>
+              <ScrollRevealBars duration={1} delay={0.15}>
+                <span>experiences.</span>
+              </ScrollRevealBars>
+            </h2>
           </div>
 
           {/* ── Tooltip (GPU-composited via transform x/y, clamped to viewport) ── */}

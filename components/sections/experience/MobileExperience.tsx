@@ -8,7 +8,6 @@ import CertificateLightbox from "@/components/ui/CertificateLightbox";
 import { FileText, ChevronDown } from "lucide-react";
 import { ScrollRevealBars } from "@/components/ui/ScrollRevealBars";
 import { Button } from "@/components/ui/button";
-import SectionHeader from "@/components/ui/SectionHeader";
 
 export default function MobileExperience() {
   const [expandedId, setExpandedId] = useState<string | null>(null);
@@ -43,11 +42,6 @@ export default function MobileExperience() {
         className="lg:hidden relative py-32 overflow-hidden"
       >
         <div className="max-w-[1400px] mx-auto px-6 md:px-10">
-          {/* Section Label */}
-          <div className="mb-12">
-            <SectionHeader number="III" label="ROAD TO MASTERY" />
-          </div>
-
           <div className="mb-14">
             <h2
               id="mobile-experience-heading"

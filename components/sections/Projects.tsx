@@ -5,7 +5,6 @@ import { gsap, ScrollTrigger } from "@/lib/gsap";
 import { projects } from "@/lib/projects-data";
 import { Button } from "@/components/ui/button";
 import { ScrollRevealBars } from "@/components/ui/ScrollRevealBars";
-import SectionHeader from "@/components/ui/SectionHeader";
 import ProjectCard from "@/components/ui/ProjectCard";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -126,10 +125,6 @@ export default function Projects() {
     >
       {/* ── Section Header ──────────────────────── */}
       <div className="relative z-10 w-full max-w-[1400px] mx-auto px-6 md:px-10 lg:px-16">
-        <div className="mb-16 lg:mb-6 xl:mb-10 motion-reduce:lg:mb-16">
-          <SectionHeader number="IV" label="BUILDS" />
-        </div>
-
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-20 lg:mb-8 xl:mb-12 motion-reduce:lg:mb-20">
           <h2
             id="projects-heading"

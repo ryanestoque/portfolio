@@ -1,5 +1,4 @@
 import { ScrollRevealBars } from "@/components/ui/ScrollRevealBars";
-import SectionHeader from "@/components/ui/SectionHeader";
 import WipeTag from "@/components/ui/WipeTag";
 
 const techCategories = [
@@ -76,10 +75,6 @@ export default function Skills() {
       className="relative py-32 overflow-hidden"
     >
       <div className="relative z-10 max-w-[1400px] mx-auto px-6 md:px-10 lg:px-16">
-        <div className="mb-16">
-          <SectionHeader number="II" label="TOOLBOX" />
-        </div>
-
         <div className="mb-20">
           <h2
             id="skills-heading"
