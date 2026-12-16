@@ -36,6 +36,13 @@ const techCategories = [
     ],
   },
   {
+    title: "AI & COMPUTER VISION",
+    items: [
+      "OpenCV",
+      "TensorFlow",
+    ],
+  },
+  {
     title: "DATABASES",
     items: [
       "MySQL",
@@ -51,6 +58,7 @@ const techCategories = [
       "GitHub",
       "Vercel",
       "Render",
+      "Railway",
     ],
   },
   {
@@ -58,6 +66,7 @@ const techCategories = [
     items: [
       "VS Code",
       "Antigravity",
+      "Codex",
       "Figma",
       "Google AI Studio",
       "Android Studio",
